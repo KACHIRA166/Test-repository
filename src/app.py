@@ -74,6 +74,42 @@ activities = {
         "schedule": "Thursdays, 3:30 PM - 4:30 PM",
         "max_participants": 20,
         "participants": ["benjamin@mergington.edu", "mia@mergington.edu"]
+    },
+    "Soccer Team": {
+        "description": "Competitive soccer team for intramural and tournament play",
+        "schedule": "Tuesdays, Thursdays, 4:00 PM - 5:30 PM",
+        "max_participants": 18,
+        "participants": ["oscar@mergington.edu", "liam@mergington.edu"]
+    },
+    "Swimming Club": {
+        "description": "Improve swimming skills and compete in aquatic events",
+        "schedule": "Mondays, Wednesdays, Fridays, 3:30 PM - 4:30 PM",
+        "max_participants": 14,
+        "participants": ["noah@mergington.edu"]
+    },
+    "Music Ensemble": {
+        "description": "Play instruments and perform in musical concerts",
+        "schedule": "Wednesdays, Fridays, 3:30 PM - 4:30 PM",
+        "max_participants": 22,
+        "participants": ["ethan@mergington.edu", "avery@mergington.edu"]
+    },
+    "Photography Club": {
+        "description": "Learn photography techniques and showcase creative work",
+        "schedule": "Thursdays, 4:00 PM - 5:00 PM",
+        "max_participants": 16,
+        "participants": ["charlotte@mergington.edu"]
+    },
+    "Robotics Club": {
+        "description": "Design, build, and program robots for competitions",
+        "schedule": "Mondays, Thursdays, 3:30 PM - 5:00 PM",
+        "max_participants": 15,
+        "participants": ["lucas@mergington.edu", "zoe@mergington.edu"]
+    },
+    "Math Olympiad": {
+        "description": "Solve challenging math problems and prepare for competitions",
+        "schedule": "Tuesdays, Fridays, 3:30 PM - 4:30 PM",
+        "max_participants": 12,
+        "participants": ["alex@mergington.edu"]
     }
 }
 
